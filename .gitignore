@@ -1,0 +1,7 @@
+config/project.env
+build/
+DerivedData/
+*.xcresult
+.DS_Store
+node_modules/
+.claude/settings.local.json
